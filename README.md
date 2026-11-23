@@ -9,3 +9,5 @@
 [Тема 4. Куча](./heap) - [Условия](./heap/README.md)
 
 [Тема 5. Двоичные деревья поиска](./bin_search_tree) - [Условия](./bin_search_tree/README.md)
+
+[Тема 6. Невзвешенные графы](./unweighted_graphs) - [Условия](./unweighted_graphs/README.md)
