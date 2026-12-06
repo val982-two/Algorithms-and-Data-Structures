@@ -11,3 +11,5 @@
 [Тема 5. Двоичные деревья поиска](./bin_search_tree) - [Условия](./bin_search_tree/README.md)
 
 [Тема 6. Невзвешенные графы](./unweighted_graphs) - [Условия](./unweighted_graphs/README.md)
+
+[Тема 7. Взвешенные графы. Алгоритмы Дейкстры и Флойда](./weighted_graphs) - [Условия](./weighted_graphs/README.md)
